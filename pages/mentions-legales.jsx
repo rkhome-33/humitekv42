@@ -1,0 +1,1 @@
+export default function Mentions(){return(<main className="mx-auto max-w-3xl px-6 py-12"><h1 className="text-3xl font-bold">Mentions légales</h1><p className="mt-4">HUMITEK – 9 Rue de Condé, 33000 Bordeaux.</p></main>)}

@@ -1,0 +1,1 @@
+export default function Conf(){return(<main className="mx-auto max-w-3xl px-6 py-12"><h1 className="text-3xl font-bold">Confidentialité</h1><p className="mt-4">Ce site utilise des cookies techniques.</p></main>)}
